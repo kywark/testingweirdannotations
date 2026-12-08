@@ -32,14 +32,14 @@
       ]
     }
   ],
-  "title": "custom -- audio annotations",
+  "title": "custom audio annotations",
   "autogenerate": {
     "enabled": false,
     "type": "custom"
   },
-  "slug": "custom-audio-annotations",
+  "slug": "custom-audio-annotations-2",
   "created_at": "2026-12-08T17:59:34.576Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-08T17:59:34.576Z",
+  "updated_at": "2026-12-08T18:02:17.896Z",
   "updated_by": "kywark"
 }
