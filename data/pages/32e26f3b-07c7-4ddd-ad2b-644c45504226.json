@@ -27,7 +27,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "this page displays a video event that has annotations associated with it.  i selected everything to display (including annotations) when I embedded the AV"
         }
       ]
     }
@@ -40,6 +40,6 @@
   "slug": "custom-video-annotations",
   "created_at": "2026-12-08T18:02:01.123Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-08T18:02:01.123Z",
+  "updated_at": "2026-12-08T18:28:45.480Z",
   "updated_by": "kywark"
 }
