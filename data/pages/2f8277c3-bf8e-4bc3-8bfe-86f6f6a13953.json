@@ -35,10 +35,10 @@
   "created_by": "kywark",
   "title": "no annotations video",
   "slug": "no-annotations-video",
-  "updated_at": "2026-12-08T18:37:43.655Z",
+  "updated_at": "2026-12-08T18:37:49.205Z",
   "updated_by": "kywark",
   "autogenerate": {
-    "enabled": false,
+    "enabled": true,
     "type": "event",
     "type_id": "00d0c8f6-e298-41b8-b35e-0ea552617633"
   }
