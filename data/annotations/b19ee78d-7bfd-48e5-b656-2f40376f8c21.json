@@ -1,5 +1,22 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 1,
+      "end_time": 2,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "b299a02d-a5f9-46e7-aab8-6114e7d8ea8c"
+    }
+  ],
   "set": "Default",
   "event_id": "1975c8b9-a6d8-455e-bd25-32d3b8ff4787",
   "source_id": "60ed0cfb-a2ef-4415-8274-d52252668a26"
