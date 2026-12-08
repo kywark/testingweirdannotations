@@ -3,7 +3,7 @@
     "5a5445ca-c3b7-4d81-9f3d-f226efa1cb24": {
       "label": "video christmas",
       "is_offline": false,
-      "file_type": "Audio",
+      "file_type": "Video",
       "file_url": "https://ia800707.us.archive.org/30/items/kidsongs-we-wish-you-a-merry-christmas-1992-vhs-record/Kidsongs%20-%20We%20Wish%20You%20a%20Merry%20Christmas%20%281992%3B%20VHS%20Record%29.mp4",
       "duration": 1711,
       "caption_set": [],
@@ -28,6 +28,6 @@
   ],
   "created_at": "2026-12-08T17:57:36.953Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-08T18:22:04.798Z",
+  "updated_at": "2026-12-08T18:34:44.176Z",
   "updated_by": "kywark"
 }
