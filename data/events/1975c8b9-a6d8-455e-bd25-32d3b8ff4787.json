@@ -1,0 +1,33 @@
+{
+  "audiovisual_files": {
+    "60ed0cfb-a2ef-4415-8274-d52252668a26": {
+      "label": "audio christmas",
+      "is_offline": false,
+      "file_type": "Audio",
+      "file_url": "https://ia600402.us.archive.org/3/items/19-the-christmas-song/01%20The%20Christmas%20Song%20%28Merry%20Christmas%20To%20You%29.mp3",
+      "duration": 192,
+      "caption_set": [],
+      "set_sort": []
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "citation": "",
+  "label": "audio",
+  "av_file_order": [
+    "60ed0cfb-a2ef-4415-8274-d52252668a26"
+  ],
+  "created_at": "2026-12-08T17:55:49.415Z",
+  "created_by": "kywark",
+  "updated_at": "2026-12-08T17:55:49.415Z",
+  "updated_by": "kywark"
+}
