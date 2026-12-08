@@ -27,7 +27,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "this page displays an audio event that has annotations associated with it.  i selected everything to display (including annotations) when I embedded the AV"
         }
       ]
     }
@@ -40,6 +40,6 @@
   "slug": "custom-audio-annotations-2",
   "created_at": "2026-12-08T17:59:34.576Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-08T18:02:17.896Z",
+  "updated_at": "2026-12-08T18:28:27.394Z",
   "updated_by": "kywark"
 }
