@@ -1,5 +1,27 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 1,
+      "end_time": 2,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "testing"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "testing",
+          "tag": "test"
+        }
+      ],
+      "uuid": "c3c80fa2-372d-4935-814f-ead4401d8a2c"
+    }
+  ],
   "set": "Default",
   "event_id": "e8d7ce4b-018e-47fa-bf5b-79bef33a8f7d",
   "source_id": "5a5445ca-c3b7-4d81-9f3d-f226efa1cb24"
