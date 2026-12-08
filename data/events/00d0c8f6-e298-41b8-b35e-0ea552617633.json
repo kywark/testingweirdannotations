@@ -3,7 +3,7 @@
     "ca8a85c5-4591-4336-9138-aa9234722395": {
       "label": "no annotations video",
       "is_offline": false,
-      "file_type": "Audio",
+      "file_type": "Video",
       "file_url": "https://ia800603.us.archive.org/34/items/TheMuppetChristmasCarolAdvert1992/The%20Muppet%20Christmas%20Carol%20Advert.mp4",
       "duration": 19,
       "caption_set": [],
@@ -28,6 +28,6 @@
   ],
   "created_at": "2026-12-08T18:01:39.716Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-08T18:01:39.716Z",
+  "updated_at": "2026-12-08T18:34:56.828Z",
   "updated_by": "kywark"
 }
