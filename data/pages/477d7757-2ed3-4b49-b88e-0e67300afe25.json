@@ -4,6 +4,14 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "this page shows a video event that has NO annotation set associated with it"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": ""
         }
       ]
@@ -78,6 +86,6 @@
   "slug": "custom-no-annotations-video",
   "created_at": "2026-12-08T18:03:39.882Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-08T18:03:39.882Z",
+  "updated_at": "2026-12-08T18:27:08.047Z",
   "updated_by": "kywark"
 }
