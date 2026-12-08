@@ -4,6 +4,14 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "this page shows an audio event that has NO annotation set associated with it"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": ""
         }
       ]
@@ -86,6 +94,6 @@
   "slug": "custom-no-annotations-audio",
   "created_at": "2026-12-08T18:03:00.932Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-08T18:03:00.932Z",
+  "updated_at": "2026-12-08T18:27:28.458Z",
   "updated_by": "kywark"
 }
