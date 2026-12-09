@@ -1,0 +1,33 @@
+{
+  "audiovisual_files": {
+    "103933fe-aa15-4ea8-a39e-a6a879c52e00": {
+      "label": "NEW video no annotations",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://ia801801.us.archive.org/33/items/a-charlie-brown-christmas-bing-can-sing-music-video/A%20Charlie%20Brown%20Christmas%20-%20Bing%20Can%20Sing%20%28Music%20Video%29.mp4",
+      "duration": 106,
+      "caption_set": [],
+      "set_sort": []
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "testing after rebuild"
+        }
+      ]
+    }
+  ],
+  "citation": "",
+  "label": "NEW video no annotations",
+  "av_file_order": [
+    "103933fe-aa15-4ea8-a39e-a6a879c52e00"
+  ],
+  "created_at": "2026-12-09T18:09:41.993Z",
+  "created_by": "kywark",
+  "updated_at": "2026-12-09T18:09:41.993Z",
+  "updated_by": "kywark"
+}
