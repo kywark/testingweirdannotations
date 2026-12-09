@@ -1,0 +1,22 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "home page",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "home-page",
+  "created_at": "2026-12-09T17:59:54.030Z",
+  "created_by": "kywark",
+  "updated_at": "2026-12-09T17:59:54.030Z",
+  "updated_by": "kywark"
+}
