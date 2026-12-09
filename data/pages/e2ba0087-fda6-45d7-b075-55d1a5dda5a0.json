@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-09T18:10:36.035Z",
+  "created_by": "kywark",
+  "title": "NEW audio no annotations",
+  "slug": "new-audio-no-annotations",
+  "updated_at": "2026-12-09T18:10:36.035Z",
+  "updated_by": "kywark",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "2861a1a5-4515-4f74-b730-f0ba4713518c"
+  }
+}
