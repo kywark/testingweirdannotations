@@ -35,10 +35,10 @@
   "created_by": "kywark",
   "title": "video",
   "slug": "video",
-  "updated_at": "2026-12-08T18:37:53.728Z",
+  "updated_at": "2026-12-09T17:58:15.520Z",
   "updated_by": "kywark",
   "autogenerate": {
-    "enabled": true,
+    "enabled": false,
     "type": "event",
     "type_id": "e8d7ce4b-018e-47fa-bf5b-79bef33a8f7d"
   }
