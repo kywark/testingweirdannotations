@@ -4,7 +4,52 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
+          "text": "testing iterations of:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "audio with annotations associated"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "audio with no annotations associated"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "video with annotations associated"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "video with NO annotations associated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "for displaying \"Annotations\" + spacing"
         }
       ]
     }
@@ -17,6 +62,6 @@
   "slug": "home-page",
   "created_at": "2026-12-09T17:59:54.030Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-09T18:00:20.841Z",
+  "updated_at": "2026-12-09T18:07:37.118Z",
   "updated_by": "kywark"
 }
