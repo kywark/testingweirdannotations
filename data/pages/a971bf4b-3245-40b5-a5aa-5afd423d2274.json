@@ -35,10 +35,10 @@
   "created_by": "kywark",
   "title": "no annotations audio",
   "slug": "no-annotations-audio",
-  "updated_at": "2026-12-09T17:58:24.238Z",
+  "updated_at": "2026-12-09T17:58:27.577Z",
   "updated_by": "kywark",
   "autogenerate": {
-    "enabled": false,
+    "enabled": true,
     "type": "event",
     "type_id": "a3476c20-e26b-42b7-b11d-d25519f3b997"
   }
