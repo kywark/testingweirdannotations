@@ -52,6 +52,38 @@
           "text": "for displaying \"Annotations\" + spacing"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "table-of-contents",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     }
   ],
   "title": "home page",
@@ -62,6 +94,6 @@
   "slug": "home-page",
   "created_at": "2026-12-09T17:59:54.030Z",
   "created_by": "kywark",
-  "updated_at": "2026-12-09T18:07:37.118Z",
-  "updated_by": "kywark"
+  "updated_at": "2026-12-11T18:48:57.198Z",
+  "updated_by": "tanyaclement"
 }
